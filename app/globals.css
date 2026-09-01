@@ -117,6 +117,19 @@ a:hover { color: var(--accent); }
   margin-bottom: 28px;
 }
 
+.sectionNote {
+  margin-top: 10px;
+  margin-bottom: 28px;
+  width: 100%;
+
+  font-size: 14px;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color: #8f8f8a;
+  letter-spacing: 0;
+}
+
 /* SELECTED WORK — keep the card structure */
 .projectGrid {
   display: grid;

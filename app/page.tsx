@@ -93,6 +93,11 @@ export default function Home() {
           <p className="kicker">SELECTED WORK</p>
         </div>
 
+      <p className="sectionNote">
+        Most of my production work is proprietary, so the projects below highlight
+        research prototypes and independent experiments I can share publicly.
+      </p>
+
         <div className="projectGrid">
           {projects.map((project, index) => (
             <article
