@@ -59,13 +59,13 @@ export default function Home() {
     <main>
       <header className="nav shell">
         <a className="mark" href="#top" aria-label="Home">
-          Robyn Han.
+          Robin Han.
         </a>
         <nav>
           <a href="#work">Work</a>
           <a href="#experience">Experience</a>
           <a href="https://github.com/sys-han">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/robynh">LinkedIn ↗</a>
+          <a href="https://www.linkedin.com/in/robinh">LinkedIn ↗</a>
         </nav>
       </header>
 
