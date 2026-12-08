@@ -65,7 +65,7 @@ export default function Home() {
           <a href="#work">Work</a>
           <a href="#experience">Experience</a>
           <a href="https://github.com/sys-han">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/robinh">LinkedIn ↗</a>
+          <a href="https://www.linkedin.com/in/rbnh">LinkedIn ↗</a>
         </nav>
       </header>
 
