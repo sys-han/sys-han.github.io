@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Home | Robyn Han",
+  title: "Home | Robin Han",
 };
 
 export default function RootLayout({
