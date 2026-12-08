@@ -284,7 +284,7 @@ export default function DataRefineryPage() {
   return (
     <main className="refineryPage">
       <header className="nav shell">
-        <a className="mark" href="/" aria-label="Home">Robyn Han.</a>
+        <a className="mark" href="/" aria-label="Home">Robin Han.</a>
         <nav>
           <a href="/">← Home</a>
           <a href="https://github.com/sys-han/data-refinery-lite">Code ↗</a>
